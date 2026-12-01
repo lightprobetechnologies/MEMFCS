@@ -76,7 +76,7 @@ Choose the search ranges and resolution for both distributions.
 | Minimum / Maximum Reaction Time (s) | Range of the reaction-time grid | `10e-9` / `2e-5` |
 | Reaction Components | Number of grid points for the reaction distribution | `100` |
 
-Grids are logarithmically spaced.
+The time components are logarithmic-ally spaced.
 
 ### 3 · Analysis
 
